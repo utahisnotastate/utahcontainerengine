@@ -1,0 +1,10 @@
+{
+  "services": {
+    "web_app": {
+      "image": "nginx:alpine",
+      "ports": ["18080:80"],
+      "environment": { "PRODUCTION": "TRUE" },
+      "volumes": ["./data:/var/www"]
+    }
+  }
+}

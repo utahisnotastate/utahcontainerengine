@@ -1,0 +1,12 @@
+{
+  "projects": {
+    "Default_Web_Node": {
+      "image": "nginx:alpine",
+      "ports": { "8080": "80" },
+      "environment": { "MODE": "PRODUCTION" },
+      "volumes": { "./web_root": "/usr/share/nginx/html" },
+      "status": "STOPPED",
+      "description": "Example web server on port 8080."
+    }
+  }
+}

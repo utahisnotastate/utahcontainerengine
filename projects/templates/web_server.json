@@ -1,0 +1,9 @@
+{
+  "title": "Starter Web Server",
+  "profile": {
+    "image": "nginx:alpine",
+    "ports": {"8080": "80"},
+    "environment": {"MODE": "PRODUCTION"},
+    "volumes": {"./web_root": "/usr/share/nginx/html"}
+  }
+}

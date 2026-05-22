@@ -1,0 +1,9 @@
+{
+  "title": "Redis Session Cache",
+  "profile": {
+    "image": "redis:7-alpine",
+    "ports": {"6379": "6379"},
+    "environment": {"APPENDONLY": "yes"},
+    "volumes": {"./redis_data": "/data"}
+  }
+}

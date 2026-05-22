@@ -1,0 +1,13 @@
+{
+  "title": "Postgres Data Vault",
+  "profile": {
+    "image": "postgres:16-alpine",
+    "ports": {"5432": "5432"},
+    "environment": {
+      "POSTGRES_DB": "utah_app",
+      "POSTGRES_USER": "utah",
+      "POSTGRES_PASSWORD": "change_me"
+    },
+    "volumes": {"./db_storage": "/var/lib/postgresql/data"}
+  }
+}

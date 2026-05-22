@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "utah-engine"
+version = "1.0.0"
+description = "Utah Container Engine (UCE) / LumenRuntime - zero-daemon container isolation"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "psutil>=5.9",
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+dev = []
+
+[project.scripts]
+utah-cli = "utah_cli:main"
+utah-studio = "utah_studio:main"
+utah-studio-prime = "utah_studio_prime:main"
+utah-studio-complete = "utah_studio_complete:main"
+
+[tool.setuptools]
+py-modules = [
+    "utah_parser",
+    "utah_runtime",
+    "utah_resources",
+    "utah_network",
+    "utah_cli",
+    "utah_engine",
+    "utah_deploy",
+    "utah_studio",
+    "utah_studio_prime",
+    "utah_workspace",
+    "utah_telemetry",
+    "utah_studio_complete",
+    "utah_engine_core",
+    "utah_isolation",
+    "utah_snapshot",
+    "lumen_core",
+    "inertial_memory",
+    "neural_scheduler",
+    "lumen_orchestrator",
+    "binary_translation",
+    "chrono_debugger",
+    "peer_mesh",
+]
